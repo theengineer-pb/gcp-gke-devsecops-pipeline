@@ -159,6 +159,6 @@ Prometheus and Grafana deployed on GKE cluster:
 ## Related Repository
 
 Kubernetes manifests and Helm charts:
-**[test-k8s](https://github.com/theengineer-pb/gcp-gke-gitops-config)**
+**[gcp-gke-gitops-config](https://github.com/theengineer-pb/gcp-gke-gitops-config)**
 
 
