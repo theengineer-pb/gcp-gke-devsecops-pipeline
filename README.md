@@ -45,7 +45,7 @@ App deployed and accessible via GKE LoadBalancer with SSL/TLS enabled through ce
 ## Repository Structure
 
 ```
-test-repo/
+gcp-gke-devsecops-pipeline/
     ├── gke-terraform/
     │     ├── main.tf        → GKE cluster definition
     │     ├── provider.tf    → GCP provider configuration
