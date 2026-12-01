@@ -73,7 +73,7 @@ Manually triggered via Jenkins UI. (But, can be configured for automatic trigger
 8. Build Docker Image
 9. Trivy Image Scan
 10. Push to GCP Artifact Registry
-11. Update helm/values.yaml in test-k8s repo
+11. Update helm/values.yaml in gcp-gke-gitops-config repo
 ```
 
 ### Pipeline 2 — Infrastructure Pipeline (Jenkinsfile-gke)
@@ -128,7 +128,7 @@ GKE cluster provisioned via Terraform with:
 
 ### Step 1 — Clone Repository
 ```bash
-git clone https://github.com/theengineer-pb/test-repo.git
+git clone https://github.com/theengineer-pb/gcp-gke-devsecops-pipeline.git
 ```
 
 ### Step 2 — Create GCS Bucket for Terraform State
